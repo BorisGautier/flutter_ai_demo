@@ -1,0 +1,8 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Mon Compteur",
+  "counterText": "Vous avez appuyé sur le bouton autant de fois :",
+  "increment": "Incrémenter",
+  "decrement": "Décrémenter",
+  "loadingData": "Chargement des données..."
+}

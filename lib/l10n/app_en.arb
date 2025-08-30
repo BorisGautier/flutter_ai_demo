@@ -1,0 +1,8 @@
+{
+  "@@locale": "en",
+  "appTitle": "My Counter App",
+  "counterText": "You have pushed the button this many times:",
+  "increment": "Increment",
+  "decrement": "Decrement",
+  "loadingData": "Loading data..."
+}
